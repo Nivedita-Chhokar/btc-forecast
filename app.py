@@ -477,9 +477,6 @@ def main():
     st.caption(
         f"Last updated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S')} UTC · "
         f"Data: Binance BTCUSDT 1h · Model: FIGARCH + Cyber-GBM + Student-t MC")
-    st.caption(
-        "⚠️ **Note:** Local prediction log resets on redeploy. "
-        "For persistent storage, connect Google Sheets via gspread (see Part C).")
 
 
 if __name__ == "__main__":
